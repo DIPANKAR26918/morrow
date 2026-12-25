@@ -37,7 +37,7 @@ export default function TabLayout() {
         name="explore"
         options={{
           title: 'Explore',
-          tabBarIcon: ({ color }) => <Feather name="compass" size={21} color={color} />,
+          tabBarIcon: ({ color }) => <Feather name="compass" size={21} color={String(color)} />,
         }}
       />
       <Tabs.Screen
@@ -55,14 +55,14 @@ export default function TabLayout() {
         name="activity"
         options={{
           title: 'Activity',
-          tabBarIcon: ({ color }) => <Feather name="bell" size={21} color={color} />,
+          tabBarIcon: ({ color }) => <Feather name="bell" size={21} color={String(color)} />,
         }}
       />
       <Tabs.Screen
         name="profile"
         options={{
           title: 'Profile',
-          tabBarIcon: ({ color }) => <Feather name="user" size={21} color={color} />,
+          tabBarIcon: ({ color }) => <Feather name="user" size={21} color={String(color)} />,
         }}
       />
     </Tabs>
