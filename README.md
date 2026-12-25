@@ -14,45 +14,47 @@ MORROW is an independent creative community for poetry, stories, essays, visual 
 
 ## Technology
 
-- React Native 0.89, Expo SDK 59 and TypeScript
+- React Native 0.88, Expo SDK 58 and TypeScript
 - Expo Router for file-based navigation
 - Supabase Auth, PostgreSQL, Storage and Realtime (connected in later phases)
 - TanStack Query for server state
 - Zustand for lightweight client state
 - React Hook Form and Zod for forms and validation
 
-Expo SDK 59 targets React Native 0.89 and requires Node.js 22.13 or newer. Keep Expo-managed native dependencies aligned with the SDK by using \`npx expo install\` and verify with \`npx expo-doctor\`.
+Expo SDK 58 is the current stable SDK line and targets React Native 0.88, React 19.3 and React Native Web 0.21. Node.js 22.13 or newer is required. Keep Expo-managed native dependencies aligned by using `npx expo install --fix` and verify with `npx expo-doctor`.
 
 ## Run locally
 
 1. Install Node.js 22.13+ and npm.
 2. Install dependencies:
 
-   \`\`\`bash
+   ```bash
    npm install
-   \`\`\`
+   npx expo install --fix
+   ```
 
 3. Start the development server:
 
-   \`\`\`bash
+   ```bash
    npx expo start
-   \`\`\`
+   ```
 
 4. Use the shortcuts for a target platform:
 
-   \`\`\`bash
+   ```bash
    npm run android
    npm run ios
    npm run web
-   \`\`\`
+   ```
 
-5. Check TypeScript:
+5. Check TypeScript and SDK compatibility:
 
-   \`\`\`bash
+   ```bash
    npm run typecheck
-   \`\`\`
+   npx expo-doctor
+   ```
 
-Copy \`.env.example\` to \`.env\` when the Supabase project is ready. Only a Supabase publishable key may be included in the client. Never expose a service-role key or database password.
+Copy `.env.example` to `.env` when the Supabase project is ready. Only a Supabase publishable key may be included in the client. Never expose a service-role key or database password.
 
 ## Implementation status
 
@@ -62,6 +64,7 @@ Copy \`.env.example\` to \`.env\` when the Supabase project is ready. Only a Sup
 - [x] Five primary navigation destinations
 - [x] Centralized brand configuration and editorial design tokens
 - [x] Instrument Serif, Inter and Literata typography
+- [x] Separate poetry stanza and prose paragraph renderers
 - [x] Honest empty states; no fabricated creators, posts or activity
 - [x] Architecture and database proposals
 
@@ -81,15 +84,15 @@ This branch is the application foundation, not a completed or backend-connected 
 
 ## Project structure
 
-\`\`\`text
+```text
 app/                    Expo Router routes and navigation
 src/
-  components/           Shared UI primitives
+  components/           Shared UI and reading primitives
   config/               Brand and runtime configuration
   features/             Feature-owned screens and domain types
   theme/                Design tokens
 docs/                   Architecture and schema proposals
 supabase/migrations/    Ordered PostgreSQL migrations (added per phase)
-\`\`\`
+```
 
 See [docs/architecture.md](docs/architecture.md) and [docs/database-schema.md](docs/database-schema.md).
