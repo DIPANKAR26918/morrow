@@ -18,12 +18,12 @@ export function HomeScreen() {
   const emptyCopy =
     feedMode === 'following'
       ? {
-          title: 'Your circle is still taking shape.',
-          description: 'Follow creators whose work speaks to you. Their new work will find its way here.',
+          title: 'Your reading circle starts here.',
+          description: 'Follow writers and artists you love. Their newest work will have a quiet place here.',
         }
       : {
-          title: 'A little room for the first spark.',
-          description: 'There are no published works to show yet. Explore creative forms while the community takes shape.',
+          title: 'The first page is still blank.',
+          description: 'When the community begins to publish, its poems, stories and images will appear here. Nothing has been filled with sample posts.',
         };
 
   return (
@@ -43,15 +43,14 @@ export function HomeScreen() {
 
       <View style={styles.intro}>
         <Text style={styles.eyebrow}>A HOME FOR WHAT YOU CREATE</Text>
-        <Text style={styles.headline}>Good things{'\n'}deserve to be shared.</Text>
+        <Text style={styles.headline}>Every voice{'\n'}has a place here.</Text>
         <Text style={styles.subheading}>
-          Read a line that stays with you. Find an image that changes your point of view.
-          Meet the people who made them.
+          A poem, a story, a sketch, a photograph. Discover the small worlds people make and share.
         </Text>
       </View>
 
       <View style={styles.categorySection}>
-        <Text style={styles.sectionLabel}>EXPLORE BY FORM</Text>
+        <Text style={styles.sectionLabel}>CHOOSE A WAY TO EXPRESS</Text>
         <View style={styles.categoryRow}>
           {CREATIVE_CATEGORIES.slice(0, 4).map((category) => (
             <View key={category.slug} style={styles.categoryPill}>
@@ -63,7 +62,7 @@ export function HomeScreen() {
 
       <View style={styles.feedSection}>
         <View style={styles.feedHeading}>
-          <Text style={styles.sectionLabel}>THE CREATIVE FEED</Text>
+          <Text style={styles.sectionLabel}>FROM THE COMMUNITY</Text>
           <Feather name="sliders" size={16} color={colors.muted} />
         </View>
 
