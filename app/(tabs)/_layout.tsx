@@ -30,7 +30,7 @@ export default function TabLayout() {
         name="index"
         options={{
           title: 'Home',
-          tabBarIcon: ({ color }) => <Feather name="home" size={21} color={color} />,
+          tabBarIcon: ({ color }) => <Feather name="home" size={21} color={String(color)} />,
         }}
       />
       <Tabs.Screen
@@ -46,7 +46,7 @@ export default function TabLayout() {
           title: 'Create',
           tabBarIcon: () => (
             <View style={styles.createButton}>
-              <Feather name="plus" size={22} color={colors.surface} />
+              <Feather name="plus" size={22} color={String(colors.surface)} />
             </View>
           ),
         }}
