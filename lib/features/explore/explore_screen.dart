@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../core/theme/morrow_theme.dart';
 import '../../core/widgets/editorial_widgets.dart';
-import 'creative_categories.dart';
+import '../discovery/creative_categories.dart';
 
 class ExploreScreen extends StatefulWidget {
   const ExploreScreen({super.key});
@@ -25,8 +25,10 @@ class _ExploreScreenState extends State<ExploreScreen> {
   Widget build(BuildContext context) {
     final normalized = _query.trim().toLowerCase();
     final categories = creativeCategories.where((category) {
-      final searchable = category.name + ' ' + category.description + ' ' + category.slug;
-      return normalized.isEmpty || searchable.toLowerCase().contains(normalized);
+      return normalized.isEmpty ||
+          category.name.toLowerCase().contains(normalized) ||
+          category.description.toLowerCase().contains(normalized) ||
+          category.slug.contains(normalized);
     }).toList(growable: false);
 
     return MorrowPage(
