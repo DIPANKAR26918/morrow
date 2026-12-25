@@ -70,7 +70,14 @@ Tokens in \`src/theme/tokens.ts\` define the initial palette, spacing, radii and
 - Interface: Inter
 - Long-form reading: Literata
 
-The first release uses the light palette. Tokens allow a dark theme to be introduced without rewriting feature screens. Content renderers remain format-specific: poetry preserves stanza spacing; stories and essays use a reading measure; visual work gives the image priority.
+The first release uses the light palette. Tokens allow a dark theme to be introduced without rewriting feature screens. Reading presentation is a first-class part of the product, not a skin applied to generic cards:
+
+- Poetry uses Literata, left-aligned authorial line breaks and visible stanza separation. It is never justified or collapsed into a paragraph.
+- Stories and essays use a comfortable reading measure, clear paragraph rhythm and restrained title/synopsis hierarchy.
+- Visual work gives the image priority; captions and creator context remain secondary.
+- Inter is reserved for controls, metadata and navigation. Instrument Serif carries expressive display headings; Literata is reserved for the act of reading.
+
+The shared `PoetryBody` and `ProseBody` components establish the first two reading primitives. Feed cards and full reading screens will compose them in later phases rather than rendering every format inside one interchangeable social card.
 
 ## Backend and security boundaries
 
