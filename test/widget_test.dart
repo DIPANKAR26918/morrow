@@ -4,8 +4,8 @@ import 'package:morrow/app/morrow_app.dart';
 
 void main() {
   testWidgets('MORROW opens on the literary home screen', (tester) async {
-    await tester.view.setPhysicalSize(const Size(430, 932));
-    await tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(430, 932);
+    tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
 
@@ -19,8 +19,8 @@ void main() {
   });
 
   testWidgets('Explore filters the creative forms locally', (tester) async {
-    await tester.view.setPhysicalSize(const Size(430, 932));
-    await tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(430, 932);
+    tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
 
@@ -38,8 +38,8 @@ void main() {
   });
 
   testWidgets('Create opens a poetry editor', (tester) async {
-    await tester.view.setPhysicalSize(const Size(430, 932));
-    await tester.view.devicePixelRatio = 1;
+    tester.view.physicalSize = const Size(430, 932);
+    tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
 
