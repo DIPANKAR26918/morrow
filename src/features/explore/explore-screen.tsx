@@ -5,7 +5,7 @@ import { Pressable, StyleSheet, Text, TextInput, View } from 'react-native';
 import { Wordmark } from '../../components/brand/wordmark';
 import { Page } from '../../components/ui/page';
 import { colors, fontFamilies, radii, spacing } from '../../theme/tokens';
-import { CREATIVE_CATEGORIES } from './categories';
+import { CREATIVE_CATEGORIES } from '../discovery/categories';
 
 export function ExploreScreen() {
   const [query, setQuery] = useState('');
@@ -31,8 +31,8 @@ export function ExploreScreen() {
       <Text style={styles.eyebrow}>LOOK A LITTLE CLOSER</Text>
       <Text style={styles.heading}>Find what{'\n'}moves you.</Text>
       <Text style={styles.description}>
-        Start with a creative form. Work and creator search will join this space as
-        publishing and discovery are connected.
+        A good story can begin with a sentence. A photograph can hold a whole afternoon.
+        Find the form that feels like yours.
       </Text>
 
       <View style={styles.searchField}>
@@ -42,7 +42,7 @@ export function ExploreScreen() {
           autoCapitalize="none"
           autoCorrect={false}
           onChangeText={setQuery}
-          placeholder="Search creative forms"
+          placeholder="Search a creative form"
           placeholderTextColor={colors.subtle}
           returnKeyType="search"
           style={styles.searchInput}
@@ -61,7 +61,7 @@ export function ExploreScreen() {
       </View>
 
       <View style={styles.sectionHeader}>
-        <Text style={styles.sectionLabel}>CREATIVE FORMS</Text>
+        <Text style={styles.sectionLabel}>A LIBRARY OF FORMS</Text>
         <Text style={styles.count}>{visibleCategories.length.toString().padStart(2, '0')}</Text>
       </View>
 
