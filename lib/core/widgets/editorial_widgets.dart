@@ -77,7 +77,7 @@ class MorrowSectionHeader extends StatelessWidget {
     return Row(
       children: [
         Expanded(child: MorrowEyebrow(label)),
-        if (trailing != null) trailing!,
+        ?trailing,
       ],
     );
   }
