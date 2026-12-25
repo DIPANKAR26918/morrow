@@ -16,11 +16,11 @@ export function CreateScreen() {
   return (
     <Page>
       <Wordmark compact />
-      <Text style={styles.eyebrow}>THE PUBLISHING DESK</Text>
-      <Text style={styles.heading}>Make room{'\n'}for an idea.</Text>
+      <Text style={styles.eyebrow}>YOUR WRITING DESK</Text>
+      <Text style={styles.heading}>Let the idea{'\n'}find its form.</Text>
       <Text style={styles.description}>
-        Every kind of work deserves a format that lets it breathe. Choose the form that
-        feels right for what you want to share.
+        A poem needs room for silence. A story needs space to unfold. Choose a form and give
+        your idea the page it deserves.
       </Text>
 
       <View style={styles.formats}>
@@ -39,8 +39,8 @@ export function CreateScreen() {
       <View style={styles.note}>
         <Feather name="edit-3" size={16} color={colors.accent} />
         <Text style={styles.noteText}>
-          The editors and private drafts are the next build stage. This screen will not
-          pretend to save work before secure draft storage exists.
+          Poems will keep their line breaks. Stories will open into a calm reading page. Private
+          drafts and publishing tools are coming in the next build stage.
         </Text>
       </View>
     </Page>
